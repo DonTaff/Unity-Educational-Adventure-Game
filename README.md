@@ -1,65 +1,121 @@
-Unity Educational Adventure Game
+# 🧭 Unity Educational Adventure Game  
+**An educational, story-driven adventure built in Unity. Learn by exploring. Progress by solving.**
 
-An educational adventure game set in a school environment, where learning happens through exploration, study notes, and quizzes.
+![Unity](https://img.shields.io/badge/Unity-Game%20Engine-black?logo=unity)
+![C#](https://img.shields.io/badge/C%23-Scripts-blue?logo=csharp)
+![Status](https://img.shields.io/badge/Status-Prototype%2FIn%20Progress-yellow)
 
-🏫 Overview
+> 🎮 **Genre:** Educational Adventure / Exploration / Mini-games  
+> 🧠 **Focus:** Learning through play, quests, and puzzles  
+> 🚧 **Stage:** Early development (prototype)
 
-Unity Educational Adventure Game is a learning-focused adventure built in Unity and set inside an interactive school. The player moves from classroom to classroom, reads study notes in each room, and then completes a quiz at the end of the classroom to test their understanding.
+---
 
-Progress is driven by quiz completion:
-if the player passes every classroom quiz, they finish the game and complete the learning journey.
+## ✨ Overview
+**Unity Educational Adventure Game** is a small adventure world designed to blend **fun exploration** with **interactive learning**.  
+Players move through themed areas, meet NPCs, complete quests, and unlock progress by solving educational challenges.
 
-✨ Key Features
+Think: *“Zelda-lite meets classroom missions.”*
 
-School-themed setting with multiple classrooms/areas.
+---
 
-Study notes per room that provide the learning material.
+## 🗺️ Core Gameplay Loop
+1. **Explore** an area and discover points of interest.  
+2. **Talk to NPCs** who give quests, questions, or tasks.  
+3. **Solve mini-games / puzzles** tied to learning content.  
+4. **Earn rewards & progress** to new zones.  
+5. **Repeat** with increasing difficulty and new concepts.
 
-Quiz at the end of each classroom for immediate knowledge assessment.
+---
 
-Clear win condition: pass all quizzes to complete the game.
+## 🧩 Learning Design
+This project supports learning via:
 
-Unity / C# project, easy to expand with new subjects, rooms, or question types.
+- **Active Recall:** quick questions embedded in gameplay  
+- **Problem Solving:** puzzles that require applying knowledge  
+- **Progressive Difficulty:** concepts scale with player progress  
+- **Instant Feedback:** the game reacts immediately to choices  
+- **Intrinsic Motivation:** story & rewards drive engagement  
 
-🎮 Gameplay Loop
+> 📌 Αν έχεις συγκεκριμένο μάθημα/θεματική (π.χ. περιβάλλον, ιστορία, μαθηματικά), πρόσθεσέ το εδώ.
 
-Enter a classroom.
+---
 
-Read the available notes/material in the room.
+## 🛠️ Tech Stack
+- **Engine:** Unity  
+- **Language:** C#  
+- **Project Type:** 3D adventure framework  
+- **Rendering:** Unity default pipeline / URP (depending on settings)
 
-Start the classroom quiz.
+---
 
-If you pass → the next classroom is unlocked.
-If you fail → you can retry.
+## 📁 Project Structure
+```text
+Unity-Educational-Adventure-Game/
+│
+├─ Assets/              # Scenes, scripts, prefabs, models, audio, UI
+├─ Packages/            # Package manifest & dependencies
+├─ ProjectSettings/     # Unity project configuration
+├─ .gitignore
+└─ README.md
+```
 
-When all quizzes are completed → game ends.
+---
 
-🚀 How to Run (Locally)
+## 🚀 Getting Started
 
-Clone the repository
+### ✅ Prerequisites
+- **Unity Hub**
+- Unity Editor version used by this project  
+  *(see `ProjectSettings/ProjectVersion.txt`)*
 
+### 📥 Installation
+```bash
 git clone https://github.com/DonTaff/Unity-Educational-Adventure-Game.git
+```
 
+1. Open **Unity Hub → Add project from disk**  
+2. Select the cloned folder  
+3. Let Unity import everything  
 
-Open the project in Unity Hub.
+---
 
-Use the recommended Unity version (or the closest compatible one).
+## 🎮 Controls (Default PC)
 
-Hit Play in Unity Editor.
-(or Build via File → Build Settings)
+- **W / A / S / D** — Move  
+- **Mouse** — Look
+- **E** — Interact 
+- **Space** — Jump  
+- **Esc** — Pause / Menu  
 
-🗂️ Project Structure (typical Unity layout)
+---
 
-Assets/ → Scenes, Scripts, UI, Prefabs, Materials, Audio, etc.
+## 🏗️ Build & Run
 
-Packages/ → Unity packages & dependencies
+### ▶️ Run in Editor
+1. Open project  
+2. Load main scene (e.g., `Assets/Scenes/Main.unity`)  
+3. Press **Play**  
 
-ProjectSettings/ → Project configuration
+---
 
-🛠️ Tech Stack
+## 🤝 Contributing
+Contributions are welcome!  
 
-Unity Engine
+1. Fork the repo  
+2. Create a feature branch:
+   ```bash
+   git checkout -b feature/my-feature
+   ```
+3. Commit your changes:
+   ```bash
+   git commit -m "Add cool feature"
+   ```
+4. Push:
+   ```bash
+   git push origin feature/my-feature
+   ```
+5. Open a Pull Request ✅  
 
-C# scripts
+---
 
-UI system for notes & quizzes
