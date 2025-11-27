@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/BasicGame.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/Scenes/Notes/Notes1/Notes1.unity
+    guid: 3768b4e166f198243b4fe9eecd7e9956
+  - enabled: 1
+    path: Assets/Scenes/Quiz/Quiz3/Quiz3.unity
+    guid: e1eb830dec170b842b6a05368af6be08
+  - enabled: 1
+    path: Assets/Scenes/Quiz/Quiz5/Quiz5.unity
+    guid: 90975a5877bef2745ad9336cb35eb65c
+  - enabled: 1
+    path: Assets/Scenes/Map/Map.unity
+    guid: cec80eac2d06c7245a0f545f29186f4e
+  - enabled: 1
+    path: Assets/Scenes/Quiz/Quiz1/Quiz1.unity
+    guid: 75e59f6801a4cee44a9fbd09643310f8
+  - enabled: 1
+    path: Assets/Scenes/Quiz/Quiz2/Quiz2.unity
+    guid: 99d5536b20305b84bb318de7037bd6a2
+  - enabled: 1
+    path: Assets/Scenes/Notes/Notes3/Notes3.unity
+    guid: 16ab783e9db1c534c858c14b1e4a9e4f
+  - enabled: 1
+    path: Assets/Scenes/Menu/Menu.unity
+    guid: b09034749d31b3d4eaf83a5b8a9f1d9e
+  - enabled: 1
+    path: Assets/Scenes/Quiz/Quiz4/Quiz4.unity
+    guid: 5d2efcc9868973945927573c718114a5
+  - enabled: 1
+    path: Assets/Scenes/Notes/Notes5/Notes5.unity
+    guid: 4436c957c291f94428782ec7724cbcff
+  - enabled: 1
+    path: Assets/Scenes/Notes/Notes4/Notes4.unity
+    guid: ee792eac6da01da48944af00b6f36a86
+  - enabled: 1
+    path: Assets/Scenes/Task/Task.unity
+    guid: 217aa8922ae2bad47b4e7346a2d44f94
+  - enabled: 1
+    path: Assets/Scenes/Notes/Notes2/Notes2.unity
+    guid: 2b19fa8009f9c994fb29102a20b9f91f
+  m_configObjects: {}
