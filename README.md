@@ -36,8 +36,6 @@ This project supports learning via:
 - **Instant Feedback:** the game reacts immediately to choices  
 - **Intrinsic Motivation:** story & rewards drive engagement  
 
-> 📌 Αν έχεις συγκεκριμένο μάθημα/θεματική (π.χ. περιβάλλον, ιστορία, μαθηματικά), πρόσθεσέ το εδώ.
-
 ---
 
 ## 🛠️ Tech Stack
@@ -88,6 +86,3 @@ git clone https://github.com/DonTaff/Unity-Educational-Adventure-Game.git
 - **Esc** — Pause / Menu  
 
 ---
-
----
-
