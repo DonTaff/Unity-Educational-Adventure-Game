@@ -21,10 +21,9 @@ Think: *“Zelda-lite meets classroom missions.”*
 
 ## 🗺️ Core Gameplay Loop
 1. **Explore** an area and discover points of interest.  
-2. **Talk to NPCs** who give quests, questions, or tasks.  
-3. **Solve mini-games / puzzles** tied to learning content.  
-4. **Earn rewards & progress** to new zones.  
-5. **Repeat** with increasing difficulty and new concepts.
+2. **Solve mini-games / puzzles** tied to learning content.  
+3. **Earn rewards & progress** to new zones.  
+4. **Repeat** with increasing difficulty and new concepts.
 
 ---
 
@@ -89,33 +88,6 @@ git clone https://github.com/DonTaff/Unity-Educational-Adventure-Game.git
 - **Esc** — Pause / Menu  
 
 ---
-
-## 🏗️ Build & Run
-
-### ▶️ Run in Editor
-1. Open project  
-2. Load main scene (e.g., `Assets/Scenes/Main.unity`)  
-3. Press **Play**  
-
----
-
-## 🤝 Contributing
-Contributions are welcome!  
-
-1. Fork the repo  
-2. Create a feature branch:
-   ```bash
-   git checkout -b feature/my-feature
-   ```
-3. Commit your changes:
-   ```bash
-   git commit -m "Add cool feature"
-   ```
-4. Push:
-   ```bash
-   git push origin feature/my-feature
-   ```
-5. Open a Pull Request ✅  
 
 ---
 
